@@ -971,6 +971,7 @@ def extract_product(session: requests.Session, url: str) -> Optional[Product]:
 DISCOUNT_RE = re.compile(
     r"(\d[\d,]*\.\d{2})\s*ILS\s*-\s*(\d+)\s*%\s*(\d[\d,]*\.\d{2})\s*ILS"
 )
+FIRST_PRICE_RE = re.compile(r"\d[\d,]*\.\d{2}\s*ILS")
 # A "discount" deeper than this is treated as a parsing error, not a sale.
 MAX_PLAUSIBLE_DISCOUNT = 0.80
 
@@ -1037,8 +1038,9 @@ def extract_prices(soup: BeautifulSoup) -> tuple:
         schema_price = _to_float(price_meta["content"])
 
     if schema_price is not None:
-        # --- Pattern A: discount text whose sale figure is OUR current price ---
         text = soup.get_text(" ", strip=True)
+
+        # --- Pattern A: discount text whose sale figure is OUR current price ---
         for m in DISCOUNT_RE.finditer(text):
             shown_sale = _to_float(m.group(1))
             pct = int(m.group(2))
@@ -1052,6 +1054,30 @@ def extract_prices(soup: BeautifulSoup) -> tuple:
                 continue  # numbers don't belong together
             if _plausible_original(shown_orig, schema_price):
                 return shown_orig, schema_price
+
+        # --- Pattern A2: schema carries the LIST price; the sale is only in
+        # the visible text ("1946.00 ILS -30% 2780.00 ILS", schema 2780).
+        # Seen Dec 2026 on Sales pages. Only this product's own price block
+        # counts: the offer scope, else the FIRST price shown on the page
+        # (carousels come later and may share our list price).
+        scope_text = _price_scope(price_meta).get_text(" ", strip=True)
+        first_price = FIRST_PRICE_RE.search(text)
+        candidates = [DISCOUNT_RE.search(scope_text)]
+        if first_price:
+            candidates.append(DISCOUNT_RE.match(text, first_price.start()))
+        for m in candidates:
+            if not m:
+                continue
+            shown_sale, pct, shown_orig = _to_float(m.group(1)), int(m.group(2)), _to_float(m.group(3))
+            if shown_sale is None or shown_orig is None:
+                continue
+            if abs(shown_orig - schema_price) > 0.01:
+                continue
+            actual_pct = round((1 - shown_sale / shown_orig) * 100) if shown_orig else -1
+            if abs(actual_pct - pct) > 1:
+                continue
+            if _plausible_original(schema_price, shown_sale):
+                return schema_price, shown_sale
 
         # --- Pattern B: strikethrough inside this product's price block ---
         scope = _price_scope(price_meta)

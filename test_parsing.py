@@ -178,6 +178,18 @@ html_d = f"""<html><body><div itemprop="offers"><meta itemprop="price" content="
 p, s = extract_prices(BeautifulSoup(html_d, "html.parser"))
 assert_eq((p, s), (2345.0, 1407.0), "strikethrough inside offer block")
 
+# Dec 2026: Sales pages put the LIST price in schema; the sale is text only.
+RECO_SAME_LIST = '<div class="reco">soulo jumper 948.00 ILS -40% 1580.00 ILS</div>'
+html_e = f"""<html><body><h1>Meli Coat</h1><meta itemprop="price" content="2780.00">
+<div class="price">1946.00 ILS -30% 2780.00 ILS</div>{RECO_SAME_LIST}</body></html>"""
+p, s = extract_prices(BeautifulSoup(html_e, "html.parser"))
+assert_eq((p, s), (2780.0, 1946.0), "schema = list price, sale from own price block")
+
+html_f = f"""<html><body><h1>Rive jumper</h1><meta itemprop="price" content="1580.00">
+<div class="price">1580.00 ILS</div>{RECO_SAME_LIST}</body></html>"""
+p, s = extract_prices(BeautifulSoup(html_f, "html.parser"))
+assert_eq((p, s), (1580.0, None), "full price ignores carousel sharing our list price")
+
 print()
 print("=" * 60)
 print("TEST 8: Descriptions with unescaped quotes / boilerplate")
