@@ -583,6 +583,102 @@ def _product_key(url: str) -> str:
     return url.rsplit("/", 1)[-1].lower()
 
 
+# =============================================================================
+# PRODUCT TYPE (merchandise taxonomy, never promo sections)
+# =============================================================================
+# Google Ads filters PMax/Shopping by product_type level 1, so it must be a
+# stable merchandise category. A product is linked from several sections
+# (/bags/... and /sales/bags/...); the crawl records every path per product
+# and product_type uses a core one. Promo membership is not a category.
+CORE_TOP_LEVELS = ["ready to wear", "men", "bags", "accessories"]
+# Anything else at level 1 (Sales, New Arrivals, Zadig Days, Last Chance...)
+# is a promo section and never becomes product_type level 1.
+FALLBACK_PRODUCT_TYPE = "Other"
+# Last resort before "Other": title word -> level 1 (space-padded, so " ring "
+# doesn't match "earring" or "keyring").
+TOP_LEVEL_TITLE_KEYWORDS = [
+    (" bag ", "Bags"), (" clutch ", "Bags"), (" shopper ", "Bags"),
+    (" necklace ", "Accessories"), (" choker ", "Accessories"),
+    (" bracelet ", "Accessories"), (" earring", "Accessories"),
+    (" ring ", "Accessories"), (" keyring ", "Accessories"),
+    (" scarf ", "Accessories"), (" scaf ", "Accessories"),
+    (" beanie ", "Accessories"), (" cap ", "Accessories"), (" hat ", "Accessories"),
+    (" belt ", "Accessories"), (" wallet ", "Accessories"), (" card holder ", "Accessories"),
+    (" sneakers ", "Accessories"), (" trainers ", "Accessories"), (" boots ", "Accessories"),
+    (" sandals ", "Accessories"), (" watch ", "Accessories"), (" perfume ", "Accessories"),
+]
+
+# product key (sku,color,slug.html) -> every category path it was linked from
+CATEGORY_PATHS_BY_KEY: dict = {}
+
+
+def _format_product_type(path: list) -> str:
+    return " > ".join(p.title() for p in path)
+
+
+def core_product_type(paths: list) -> Optional[str]:
+    """Best core path among `paths` (lists of lowercase segments), or None.
+
+    Core top level first (in CORE_TOP_LEVELS order), then the deepest path.
+    """
+    core = [p for p in paths if p and p[0].lower() in CORE_TOP_LEVELS]
+    if not core:
+        return None
+    best = min(core, key=lambda p: (CORE_TOP_LEVELS.index(p[0].lower()), -len(p), p))
+    return _format_product_type(best)
+
+
+def fill_promo_only_types(products: list, promo_only_ids: set) -> int:
+    """Give products found only under promo sections a core product_type.
+
+    1. another colour of the same item_group_id with a core type (full path);
+    2. level 1 only: the promo path's own second level when it is a core
+       name ("Sales > Bags" -> "Bags"), else the most common level 1 among
+       core products with the same GPC (+ gender first, then GPC alone).
+       Level 2 is not guessed: a wrong subcategory is worse than none.
+    3. FALLBACK_PRODUCT_TYPE.
+    Returns how many fell through to the fallback.
+    """
+    from collections import Counter
+    by_group, by_gpc_g, by_gpc = {}, {}, {}
+    for p in products:
+        if p.id in promo_only_ids or not p.product_type:
+            continue
+        by_group.setdefault(p.item_group_id, p.product_type)
+        if p.google_product_category:
+            top = p.product_type.split(" > ")[0]
+            by_gpc_g.setdefault((p.google_product_category, p.gender), Counter())[top] += 1
+            by_gpc.setdefault(p.google_product_category, Counter())[top] += 1
+    fallback = 0
+    for p in products:
+        if p.id not in promo_only_ids:
+            continue
+        new = by_group.get(p.item_group_id)
+        parts = [s.lower() for s in (p.product_type or "").split(" > ")]
+        if not new and len(parts) > 1 and parts[1] in CORE_TOP_LEVELS:
+            new = parts[1].title()
+        if not new and p.google_product_category:
+            c = (by_gpc_g.get((p.google_product_category, p.gender))
+                 or by_gpc.get(p.google_product_category))
+            if c:
+                new = c.most_common(1)[0][0]
+        if not new:
+            title_l = " " + (p.title or "").lower() + " "
+            for kw, top in TOP_LEVEL_TITLE_KEYWORDS:
+                if kw in title_l:
+                    new = top
+                    break
+        if not new:
+            new = FALLBACK_PRODUCT_TYPE
+            fallback += 1
+        p.product_type = new
+        # Re-infer GPC from the real category (title rules still run first).
+        gpc = infer_google_category(new, p.title)
+        if gpc:
+            p.google_product_category = gpc
+    return fallback
+
+
 def discover_product_urls(session: requests.Session, seeds: list) -> list:
     """BFS crawl: from each seed, follow every subcategory link the site exposes
     and collect all product URLs we encounter.
@@ -632,6 +728,10 @@ def discover_product_urls(session: requests.Session, seeds: list) -> list:
             if PRODUCT_URL_RE.match(link_path):
                 full = urljoin(BASE_URL, link_path)
                 key = _product_key(full)
+                cat = [s.lower() for s in parse_product_url(full).get("category_path", [])]
+                known = CATEGORY_PATHS_BY_KEY.setdefault(key, [])
+                if cat and cat not in known:
+                    known.append(cat)
                 if key not in seen_products:
                     seen_products.add(key)
                     out.append(full)
@@ -939,7 +1039,12 @@ def extract_product(session: requests.Session, url: str) -> Optional[Product]:
     size = detect_size(soup)
 
     # --- Category path (for product_type) ---
-    product_type = " > ".join(p.title() for p in meta["category_path"])
+    # A core merchandise path if the product was linked from one anywhere in
+    # the crawl; else the URL's own path for now (promo-only products get a
+    # core type in fill_promo_only_types() after extraction).
+    own_path = [s.lower() for s in meta["category_path"]]
+    all_paths = CATEGORY_PATHS_BY_KEY.get(_product_key(url), []) + [own_path]
+    product_type = core_product_type(all_paths) or _format_product_type(own_path)
 
     # --- Compose variant ID ---
     variant_id = make_variant_id(meta["sku"], meta["color"])
@@ -1316,6 +1421,15 @@ def main():
                 log.error(f"  failed: {url} — {e}")
 
     log.info(f"extracted {len(products)} products successfully")
+
+    # --- product_type: no promo sections at level 1 ---
+    promo_only = {p.id for p in products
+                  if not p.product_type
+                  or p.product_type.split(" > ")[0].lower() not in CORE_TOP_LEVELS}
+    if promo_only:
+        fell_back = fill_promo_only_types(products, promo_only)
+        log.info(f"product_type: {len(promo_only)} promo-only product(s) mapped to a core "
+                 f"category; {fell_back} set to '{FALLBACK_PRODUCT_TYPE}'")
 
     # --- Apply GPC overrides (if any) ---
     if gpc_overrides:
