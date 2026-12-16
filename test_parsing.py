@@ -284,5 +284,27 @@ assert_eq(build_display_title("ROCK BAG", None, None), "Rock Bag", "no colour, n
 
 print()
 print("=" * 60)
+print("TEST: product_type never uses promo sections")
+print("=" * 60)
+from types import SimpleNamespace as NS
+from zv_feed import core_product_type, fill_promo_only_types
+assert_eq(core_product_type([["sales","women"],["ready to wear","coats & jackets"]]), "Ready To Wear > Coats & Jackets", "core path beats promo path")
+assert_eq(core_product_type([["new arrivals","bags"],["bags","our lines","rock"],["bags","clutches"]]), "Bags > Our Lines > Rock", "deepest core path")
+assert_eq(core_product_type([["sales","women"]]), None, "promo only -> None")
+P = lambda i, g, pt, t, gpc=None, gen="female": NS(id=i, item_group_id=g, product_type=pt, title=t, google_product_category=gpc, gender=gen)
+ps = [P("A_BLACK","A","Ready To Wear > Coats & Jackets","Meli Coat - Black",5598),
+      P("A_CARAMEL","A","Sales > Women","Meli Coat - Caramel",5598),
+      P("B_FLASH","B","Sales > Bags","Rock XL Mat Bag - Flash",3032),
+      P("C_BLACK","C","Sales > Women","Eli Jeans - Black",204),
+      P("D_BLACK","D","Ready To Wear > Pants & Jeans","Pistol Pants - Black",204),
+      P("E_GOLD","E","New Arrivals > Holiday Season","Rock Feather Bracelet - Gold",None),
+      P("F_BLACK","F","New Arrivals > Holiday Season","Mystery Object - Black",None)]
+fb = fill_promo_only_types(ps, {"A_CARAMEL","B_FLASH","C_BLACK","E_GOLD","F_BLACK"})
+assert_eq([p.product_type for p in ps], ["Ready To Wear > Coats & Jackets","Ready To Wear > Coats & Jackets","Bags","Ready To Wear","Ready To Wear > Pants & Jeans","Accessories","Other"], "sibling colour, promo 2nd level, GPC level 1, title keyword, Other")
+assert_eq(fb, 1, "one product falls back to Other")
+
+
+print()
+print("=" * 60)
 print("ALL TESTS PASSED ✓")
 print("=" * 60)
