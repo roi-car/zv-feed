@@ -457,13 +457,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/ready+to+wear/sweaters+%26+cardigans/kwdr01254,encre,serena-dress-100%25-cashmere.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/ready+to+wear/shirts+%26+tops/wwcr01355,black,cenly-camisole.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/ready+to+wear/shirts+%26+tops/wwcr01355,black,cenly-camisole.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/ready+to+wear/sweaters+%26+cardigans/kwdr01254,encre,serena-dress-100%25-cashmere.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -529,7 +529,19 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/ready+to+wear/pants+%26+jeans/wwje01356,light+blue,elda-jeans.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://www.zadigetvoltaire.co.il/en/product/ready+to+wear/shirts+%26+tops/wwcr01347,white,calina-satin-camisole.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/ready+to+wear/coats+%26+jackets/rwow01302,black,loki-leather-jacket.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -542,18 +554,6 @@
   </url>
   <url>
     <loc>https://www.zadigetvoltaire.co.il/en/product/ready+to+wear/iconics/rwpa01097,black,phlame-pants-100%25-leather.html</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/ready+to+wear/coats+%26+jackets/rwow01302,black,loki-leather-jacket.html</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/ready+to+wear/pants+%26+jeans/wwje01356,light+blue,elda-jeans.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -589,6 +589,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/ready+to+wear/iconics/wwcr01313,ecru,christy-camisole-100%25-silk.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://www.zadigetvoltaire.co.il/en/product/ready+to+wear/iconics/wwpa01902,encre,pistol-pants.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
@@ -601,25 +607,19 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/ready+to+wear/iconics/wwcr01313,ecru,christy-camisole-100%25-silk.html</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://www.zadigetvoltaire.co.il/en/product/ready+to+wear/shirts+%26+tops/wwsh02366,judo,tyrica-shirt.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/ready+to+wear/shirts+%26+tops/wwsh00033,ecru,tink-satin-top.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/ready+to+wear/shirts+%26+tops/wwsh02313,ecru,thely-shirt-100%25-silk.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/ready+to+wear/shirts+%26+tops/wwsh02313,ecru,thely-shirt-100%25-silk.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/ready+to+wear/shirts+%26+tops/wwsh00033,ecru,tink-satin-top.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -697,13 +697,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/ready+to+wear/coats+%26+jackets/wwco01266,dark+chocolate,fleur-coat.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/ready+to+wear/iconics/kwsw02923,black,nalma-jumper-100%25-cashmere.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/ready+to+wear/iconics/kwsw02923,black,nalma-jumper-100%25-cashmere.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/ready+to+wear/coats+%26+jackets/wwco01266,dark+chocolate,fleur-coat.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -919,13 +919,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/men/sweatshirts/jmss01384,gris+chine,sweelo-sweatshirt.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/men/t-shirts/jmtn01677,judo,monastir-henley-t-shirt.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/men/t-shirts/jmtn01677,judo,monastir-henley-t-shirt.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/men/sweatshirts/jmss01384,gris+chine,sweelo-sweatshirt.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -955,13 +955,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/men/sweaters+%26+cardigans/kmca01303,medium+grey,camille-cardigan-100%25-cashmere.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/men/sweaters+%26+cardigans/kmsw01848,gris+chine+clai,swonny-sweater.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/men/sweaters+%26+cardigans/kmsw01848,gris+chine+clai,swonny-sweater.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/men/sweaters+%26+cardigans/kmca01303,medium+grey,camille-cardigan-100%25-cashmere.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -985,19 +985,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/men/sweaters+%26+cardigans/kmsw01868,encre,teiss-jumper-100%25-cashmere.html</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://www.zadigetvoltaire.co.il/en/product/men/iconics/wmje00005,noir,steeve-jeans.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/men/shirts/rmsh01018,daim,sergy-suede-shirt.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/men/sweaters+%26+cardigans/kmsw01868,encre,teiss-jumper-100%25-cashmere.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -1009,19 +1003,13 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/men/shirts/rmsh01018,daim,sergy-suede-shirt.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://www.zadigetvoltaire.co.il/en/product/men/t-shirts/jmts00631,judo,jimmy-t-shirt.html</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/men/pants+%26+jeans/wmje01201,brut,john-jeans.html</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/men/coats+%26+jackets/wmow01432,latte,konnice-jacket.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -1033,7 +1021,19 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/men/pants+%26+jeans/wmje01201,brut,john-jeans.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://www.zadigetvoltaire.co.il/en/product/men/shirts/wmsh01351,tea,sid-shirt.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/men/coats+%26+jackets/wmow01432,latte,konnice-jacket.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -1057,13 +1057,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/men/coats+%26+jackets/rmow01125,dark+chocolate,base-suede-jacket.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/men/pants+%26+jeans/jmbs01036,tea,pablo-shorts.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/men/pants+%26+jeans/jmbs01036,tea,pablo-shorts.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/men/coats+%26+jackets/rmow01125,dark+chocolate,base-suede-jacket.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -1135,13 +1135,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/bags/shoulder+bags/lwba04525,cognac,rocky-ii-western-used-bag.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/bags/shoulder+bags/lwba04524,silent,rocky-ii-denim-bag.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/bags/shoulder+bags/lwba04524,silent,rocky-ii-denim-bag.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/bags/shoulder+bags/lwba04525,cognac,rocky-ii-western-used-bag.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -1735,13 +1735,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/new+arrivals/bags/lwba04345,gold,kate-wallet-bag-vintage-metal.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/accessories/iconics/lwsg00001,fierce,zv-pass-card-holder.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/accessories/iconics/lwsg00001,fierce,zv-pass-card-holder.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/new+arrivals/bags/lwba04345,gold,kate-wallet-bag-vintage-metal.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -1801,13 +1801,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/sales/women/wwco01279,caramel,meli-coat.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/sales/women/wwco01279,dark+chocolate,meli-coat.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/sales/women/wwco01279,dark+chocolate,meli-coat.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/sales/women/wwco01279,caramel,meli-coat.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -1903,13 +1903,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/sales/bags/whap2018f,noir,rock-studs-bag.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/sales/women/wwto02055,black,tarys-tank-top.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/sales/women/wwto02055,black,tarys-tank-top.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/sales/bags/whap2018f,noir,rock-studs-bag.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -2233,13 +2233,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/sales/men/pwgmz1105h,anthracite,kennedy-cashmere-sweater.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/sales/men/pwgmz1105h,fougere,kennedy-cashmere-sweater.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/sales/men/pwgmz1105h,fougere,kennedy-cashmere-sweater.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/sales/men/pwgmz1105h,anthracite,kennedy-cashmere-sweater.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -2617,13 +2617,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/ready+to+wear/sweaters+%26+cardigans/kwca01690,tea,saya-cardigan.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/ready+to+wear/sweaters+%26+cardigans/kwca01699,medium+grey,missya-cardigan-100%25-cashmere.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/ready+to+wear/sweaters+%26+cardigans/kwca01699,medium+grey,missya-cardigan-100%25-cashmere.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/ready+to+wear/sweaters+%26+cardigans/kwca01690,tea,saya-cardigan.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -2677,13 +2677,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/ready+to+wear/coats+%26+jackets/rwow01265,judo,liamys-leather-jacket.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/ready+to+wear/coats+%26+jackets/wwow01762,medium+blue,lessa-denim-jacket.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/ready+to+wear/coats+%26+jackets/wwow01762,medium+blue,lessa-denim-jacket.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/ready+to+wear/coats+%26+jackets/rwow01265,judo,liamys-leather-jacket.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -2701,13 +2701,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/ready+to+wear/dresses+%26+skirts/wwsk01629,cherry,jeto-satin-skirt.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/ready+to+wear/dresses+%26+skirts/rwsk01065,cherry,jaime-leather-skirt.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/ready+to+wear/dresses+%26+skirts/rwsk01065,cherry,jaime-leather-skirt.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/ready+to+wear/dresses+%26+skirts/wwsk01629,cherry,jeto-satin-skirt.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -3049,13 +3049,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/ready+to+wear/pants+%26+jeans/wwpa01921,bleu+oxford,poma-pants.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/ready+to+wear/pants+%26+jeans/wwbs01178,light+blue,sadys-shorts.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/ready+to+wear/pants+%26+jeans/wwbs01178,light+blue,sadys-shorts.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/ready+to+wear/pants+%26+jeans/wwpa01921,bleu+oxford,poma-pants.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -3097,25 +3097,25 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/ready+to+wear/sweatshirts/jwss01747,cherry,georgy-sweatshirt.html</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://www.zadigetvoltaire.co.il/en/product/ready+to+wear/sweatshirts/jwss01745,black,sunca-sweatshirt.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/bags/clutches/lwba03974,black,rock-mini-quilted-clutch.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/ready+to+wear/sweatshirts/jwss01747,cherry,georgy-sweatshirt.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.zadigetvoltaire.co.il/en/product/ready+to+wear/sweatshirts/jwss01730,gris+chine+clai,olive-sweatshirt.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/bags/clutches/lwba03974,black,rock-mini-quilted-clutch.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -3301,12 +3301,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/bags/bag+accessories/lwog01143,shiny+silver,chain-charms-key-ring.html</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://www.zadigetvoltaire.co.il/en/product/bags/bag+accessories/lwog02319,black,motorider-keyring.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
@@ -3320,6 +3314,12 @@
   </url>
   <url>
     <loc>https://www.zadigetvoltaire.co.il/en/product/bags/bag+accessories/lwog02302,silver,mouse-skater-keyring.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/bags/bag+accessories/lwog01143,shiny+silver,chain-charms-key-ring.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -3979,13 +3979,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/accessories/fragrance/pwpf00104,white,zadig-perfume-refill-150-ml.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/accessories/hats+%26+caps/owht01162,flash,new-era-x-zv-velvet-tennis-cap.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/accessories/hats+%26+caps/owht01162,flash,new-era-x-zv-velvet-tennis-cap.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/accessories/fragrance/pwpf00104,white,zadig-perfume-refill-150-ml.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -4021,13 +4021,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/accessories/hats+%26+caps/owht01157,encre,new-era-x-zv-zadig-cap.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/accessories/hats+%26+caps/owht01159,light+blue,new-eraxzv-denim-voltaire-cap.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/accessories/hats+%26+caps/owht01159,light+blue,new-eraxzv-denim-voltaire-cap.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/accessories/hats+%26+caps/owht01157,encre,new-era-x-zv-zadig-cap.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -4177,25 +4177,25 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/accessories/watches/owwt00130,silver,voltaire-r-r-watch.html</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://www.zadigetvoltaire.co.il/en/product/accessories/watches/owwt00129,yellow,zadig-small-watch.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/accessories/watches/owwt00091,ink,time2love-watch.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/accessories/watches/owwt00130,silver,voltaire-r-r-watch.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.zadigetvoltaire.co.il/en/product/accessories/watches/owwt00131,kaki,voltaire-wings-watch.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/accessories/watches/owwt00091,ink,time2love-watch.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -4213,13 +4213,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/accessories/watches/owwt00119,gold,watch-wings-gold.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/men/accessories/lwsg03768,black,card-holder-zv-card.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/men/accessories/lwsg03768,black,card-holder-zv-card.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/accessories/watches/owwt00119,gold,watch-wings-gold.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -4231,13 +4231,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/men/accessories/smsn00095,power,wings-high-top-men-trainers.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/men/accessories/wjab4023h,noir,zv-initiale-noam-card.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/men/accessories/wjab4023h,noir,zv-initiale-noam-card.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/men/accessories/smsn00095,power,wings-high-top-men-trainers.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -4255,25 +4255,25 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/men/pants+%26+jeans/wmje00012,gris,mick-jeans.html</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://www.zadigetvoltaire.co.il/en/product/men/pants+%26+jeans/wmje00010,medium+blue,mick-jeans.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/men/pants+%26+jeans/wmje00009,brut,mick-jeans.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/men/pants+%26+jeans/wmje00012,gris,mick-jeans.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.zadigetvoltaire.co.il/en/product/men/pants+%26+jeans/wmje00003,medium+blue,steeve-jeans.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/men/pants+%26+jeans/wmje00009,brut,mick-jeans.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -4315,7 +4315,7 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/men/t-shirts/jmtn01631,gris+chine,tunisien-monastir.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/men/t-shirts/jmtn01631,black,tunisien-monastir.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -4327,7 +4327,7 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/men/t-shirts/jmtn01631,black,tunisien-monastir.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/men/t-shirts/jmtn01631,gris+chine,tunisien-monastir.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -4345,13 +4345,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/men/t-shirts/jmtn01630,encre,tunisien-monastir-t-shirt.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/men/t-shirts/jmtn01630,gris+chine,tunisien-monastir-t-shirt.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.zadigetvoltaire.co.il/en/product/men/t-shirts/jmtn01630,gris+chine,tunisien-monastir-t-shirt.html</loc>
+    <loc>https://www.zadigetvoltaire.co.il/en/product/men/t-shirts/jmtn01630,encre,tunisien-monastir-t-shirt.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
