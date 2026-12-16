@@ -314,6 +314,12 @@ def infer_google_category(product_type: str, title: str) -> Optional[int]:
             if keyword in title_lower:
                 return code
 
+    # Stage 3: walk up the path ("Bags > Our Lines > Rock" -> "bags")
+    if product_type:
+        for seg in reversed(product_type.split(" > ")[:-1]):
+            if seg.lower().strip() in GPC_BY_LEAF:
+                return GPC_BY_LEAF[seg.lower().strip()]
+
     return None
 
 
@@ -590,7 +596,11 @@ def _product_key(url: str) -> str:
 # stable merchandise category. A product is linked from several sections
 # (/bags/... and /sales/bags/...); the crawl records every path per product
 # and product_type uses a core one. Promo membership is not a category.
-CORE_TOP_LEVELS = ["ready to wear", "men", "bags", "accessories"]
+# Preference when a product is listed under several departments. Accessories
+# first keeps wallets / card holders (also under Bags) in Accessories, and
+# keeps fragrance, luggage tags etc. out of "Men > Accessories"; clothing is
+# only ever under Ready To Wear or Men.
+CORE_TOP_LEVELS = ["accessories", "bags", "ready to wear", "men"]
 # Anything else at level 1 (Sales, New Arrivals, Zadig Days, Last Chance...)
 # is a promo section and never becomes product_type level 1.
 FALLBACK_PRODUCT_TYPE = "Other"
@@ -619,12 +629,17 @@ def _format_product_type(path: list) -> str:
 def core_product_type(paths: list) -> Optional[str]:
     """Best core path among `paths` (lists of lowercase segments), or None.
 
-    Core top level first (in CORE_TOP_LEVELS order), then the deepest path.
+    1. CORE_TOP_LEVELS order;
+    2. within that department, a leaf that names a product kind (a GPC_BY_LEAF
+       key: "Shoulder Bags", "T-Shirts") beats a line or collection leaf
+       ("Our Lines > Rock", "Iconics", "Men > Accessories");
+    3. then the deepest path.
     """
     core = [p for p in paths if p and p[0].lower() in CORE_TOP_LEVELS]
     if not core:
         return None
-    best = min(core, key=lambda p: (CORE_TOP_LEVELS.index(p[0].lower()), -len(p), p))
+    best = min(core, key=lambda p: (CORE_TOP_LEVELS.index(p[0].lower()),
+                                    p[-1].lower() not in GPC_BY_LEAF, -len(p), p))
     return _format_product_type(best)
 
 

@@ -289,7 +289,12 @@ print("=" * 60)
 from types import SimpleNamespace as NS
 from zv_feed import core_product_type, fill_promo_only_types
 assert_eq(core_product_type([["sales","women"],["ready to wear","coats & jackets"]]), "Ready To Wear > Coats & Jackets", "core path beats promo path")
-assert_eq(core_product_type([["new arrivals","bags"],["bags","our lines","rock"],["bags","clutches"]]), "Bags > Our Lines > Rock", "deepest core path")
+assert_eq(core_product_type([["new arrivals","bags"],["bags","our lines","rock"],["bags","clutches"]]), "Bags > Clutches", "product-kind leaf beats line leaf")
+assert_eq(core_product_type([["bags","our lines","rock"]]), "Bags > Our Lines > Rock", "line path when it is the only one")
+assert_eq(core_product_type([["bags","wallets & purses"],["accessories","iconics"]]), "Accessories > Iconics", "wallets stay in Accessories")
+assert_eq(core_product_type([["men","accessories"],["accessories","fragrance"]]), "Accessories > Fragrance", "not Men > Accessories")
+assert_eq(core_product_type([["men","iconics"],["men","t-shirts"]]), "Men > T-Shirts", "kind leaf within Men")
+assert_eq(infer_google_category("Bags > Our Lines > Rock", "Rock Nano Grained - Black"), 3032, "GPC walks up to Bags")
 assert_eq(core_product_type([["sales","women"]]), None, "promo only -> None")
 P = lambda i, g, pt, t, gpc=None, gen="female": NS(id=i, item_group_id=g, product_type=pt, title=t, google_product_category=gpc, gender=gen)
 ps = [P("A_BLACK","A","Ready To Wear > Coats & Jackets","Meli Coat - Black",5598),
